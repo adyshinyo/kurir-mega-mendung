@@ -4,7 +4,7 @@ Game kurir browser gratis berlatar kampung Indonesia dengan motif awan mega mend
 
 *A free browser courier game set in an Indonesian village with Cirebon's mega mendung clouds. Pick up parcels at the depot, deliver to the golden-arrow house, and score big before your shift ends.*
 
-![Cover](cover-itch-630x500.png)
+![Logo Kurir Mega Mendung](logo-kurir-mega-mendung.jpg)
 
 ## Main / Play
 
